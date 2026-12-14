@@ -8,7 +8,7 @@ Setup help for families: https://worksheet-forge.github.io/spelling68/help.html
 ## How it works
 
 - Each test is 20 random words from the 900-word list. Words don't repeat until all 900 have come up.
-- Tap the honeycomb button to hear the word again, or use **Say it slowly** and **Use in a sentence** for help.
+- Tap the honeycomb button to hear the word again, or use **Say it slowly**, **Use in a sentence** and **Definition** for help.
 - The score page shows every word, what was typed and the correct spelling. **Redo the missed words** retests just the misses.
 - Answers aren't case-sensitive, and either spelling counts for words with two accepted spellings (like "meager, meagre"). Multi-word entries like "blind spot" need every word, hyphenated ones like "brother-in-law" need their hyphens, and ones like "fool's gold" need the apostrophe.
 - Accent marks are optional: "eclair" counts for éclair and "Gruyere" for Gruyère.
@@ -23,7 +23,7 @@ Word 538 is printed as "necroolis" in the PSIA booklet. That's a typo for **necr
 
 - `index.html` is the app.
 - `help.html` is the setup page for families.
-- `audio/` holds the recorded clips (words, slow versions, sentences, letters and score messages), made with Kokoro text-to-speech. If a clip is missing, the app uses the device's built-in voice for it.
+- `audio/` holds the recorded clips (words, slow versions, sentences, definitions, letters and score messages), made with Kokoro text-to-speech. If a clip is missing, the app uses the device's built-in voice for it.
 - `sw.js`, `manifest.webmanifest` and the icons let it work offline and install to the Home Screen.
 
 The `audio` folder name must stay lowercase. GitHub Pages treats `Audio` and `audio` as different folders.
